@@ -12,4 +12,16 @@
 | [0183-customers-who-never-order](https://github.com/kiranjharbade17/dsa_practice/tree/master/0183-customers-who-never-order) |
 | [0196-delete-duplicate-emails](https://github.com/kiranjharbade17/dsa_practice/tree/master/0196-delete-duplicate-emails) |
 | [0596-classes-with-at-least-5-students](https://github.com/kiranjharbade17/dsa_practice/tree/master/0596-classes-with-at-least-5-students) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/kiranjharbade17/dsa_practice/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/kiranjharbade17/dsa_practice/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/kiranjharbade17/dsa_practice/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
