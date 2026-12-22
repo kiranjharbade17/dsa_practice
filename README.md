@@ -25,4 +25,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/kiranjharbade17/dsa_practice/tree/master/0020-valid-parentheses) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/kiranjharbade17/dsa_practice/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
